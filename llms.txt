@@ -1,0 +1,46 @@
+# Geotechnik — Plauen
+
+> Geotechnical engineering services in Plauen, Deutschland.
+
+## Services
+- [Anker](https://plauen.geotechnik.biz/anker/)
+- [Aushub](https://plauen.geotechnik.biz/aushub/)
+- [Aushub Monitoring](https://plauen.geotechnik.biz/aushub-monitoring/)
+- [Bodenplatten](https://plauen.geotechnik.biz/bodenplatten/)
+- [Bodenverbesserung](https://plauen.geotechnik.biz/bodenverbesserung/)
+- [Boschungsstabilitat](https://plauen.geotechnik.biz/boschungsstabilitat/)
+- [Cbr Strasse](https://plauen.geotechnik.biz/cbr-strasse/)
+- [Cpt Versuch](https://plauen.geotechnik.biz/cpt-versuch/)
+- [Erdbebenisolierung](https://plauen.geotechnik.biz/erdbebenisolierung/)
+- [Flexibler Belag](https://plauen.geotechnik.biz/flexibler-belag/)
+- [Geophysik](https://plauen.geotechnik.biz/geophysik/)
+- [Grundungen](https://plauen.geotechnik.biz/grundungen/)
+- [Hange](https://plauen.geotechnik.biz/hange/)
+- [In Situ Durchlassigkeit](https://plauen.geotechnik.biz/in-situ-durchlassigkeit/)
+- [Injektionen](https://plauen.geotechnik.biz/injektionen/)
+- [Korngrossenanalyse](https://plauen.geotechnik.biz/korngrossenanalyse/)
+- [Labor](https://plauen.geotechnik.biz/labor/)
+- [Labor In Situ](https://plauen.geotechnik.biz/labor-in-situ/)
+- [Masw](https://plauen.geotechnik.biz/masw/)
+- [Pfahle](https://plauen.geotechnik.biz/pfahle/)
+- [Plattendruckversuch](https://plauen.geotechnik.biz/plattendruckversuch/)
+- [Ruttelverdichtung](https://plauen.geotechnik.biz/ruttelverdichtung/)
+- [Sandkegel Dichte](https://plauen.geotechnik.biz/sandkegel-dichte/)
+- [Schottersaulen](https://plauen.geotechnik.biz/schottersaulen/)
+- [Schurfgruben](https://plauen.geotechnik.biz/schurfgruben/)
+- [Seismik](https://plauen.geotechnik.biz/seismik/)
+- [Seismische Refraktion](https://plauen.geotechnik.biz/seismische-refraktion/)
+- [Spt Bohrung](https://plauen.geotechnik.biz/spt-bohrung/)
+- [Strassenbau](https://plauen.geotechnik.biz/strassenbau/)
+- [Stutzmauern](https://plauen.geotechnik.biz/stutzmauern/)
+- [Tiefe Aushube](https://plauen.geotechnik.biz/tiefe-aushube/)
+- [Triaxialversuch](https://plauen.geotechnik.biz/triaxialversuch/)
+- [Untersuchung](https://plauen.geotechnik.biz/untersuchung/)
+- [Weichbodentunnel](https://plauen.geotechnik.biz/weichbodentunnel/)
+
+## Contact
+- Website: https://plauen.geotechnik.biz/
+
+## About
+This site provides geotechnical engineering services in Plauen, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
